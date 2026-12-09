@@ -1,3 +1,12 @@
+## [0.4.29](https://github.com/brillout/react-streaming/compare/v0.4.28...v0.4.29) (2026-12-09)
+
+
+### Bug Fixes
+
+* count useAsync()'s infinite-loop check per render, not per process ([#73](https://github.com/brillout/react-streaming/issues/73)) ([5099f0e](https://github.com/brillout/react-streaming/commit/5099f0e4f2108e4fb5eae30fe0057cd35f9b17ca))
+
+
+
 ## [0.4.28](https://github.com/brillout/react-streaming/compare/v0.4.27...v0.4.28) (2026-11-26)
 
 
