@@ -327,7 +327,7 @@ If you want `someAsyncFunc()` to be re-run, then change `key`. The `someAsyncFun
 
 Usually the key is set to `['name-of-the-function', ...functionArguments]`.
 
-> You can think of `key` to serve a similar purpose to [React Queries's key](https://tanstack.com/query/v4/docs/guides/query-keys), and to the `deps` argument of React's [`useEffect(fn, deps)`](https://reactjs.org/docs/hooks-effect.html#tip-optimizing-performance-by-skipping-effects).
+> You can think of `key` to serve a similar purpose to [React Queries's key](https://tanstack.com/query/v4/docs/framework/react/guides/query-keys), and to the `deps` argument of React's [`useEffect(fn, deps)`](https://reactjs.org/docs/hooks-effect.html#tip-optimizing-performance-by-skipping-effects).
 
 
 ### `injectToStream()`
