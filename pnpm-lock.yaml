@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       '@brillout/import':
-        specifier: ^0.2.3
-        version: 0.2.6
+        specifier: ^0.2.7
+        version: 0.2.7
       '@brillout/json-serializer':
         specifier: ^0.5.25
         version: 0.5.25
@@ -274,8 +274,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@brillout/import@0.2.6':
-    resolution: {integrity: sha512-1GUTmADc8trUC1YSW2lp9r6PmwluMoEyHajnE1kxVdbKGD0wJOlq/DvTWMUqLtBDCnQR+n//qgMtz6HwA/lotA==}
+  '@brillout/import@0.2.7':
+    resolution: {integrity: sha512-+7vSZCAKO1GJXPjK0P+QKICCF05Qgyu0fiHUGH1oL6pop8KexYw3EtAyJJojifpXIpNcOuxBcoYJwzPc5vOCwQ==}
 
   '@brillout/json-serializer@0.5.24':
     resolution: {integrity: sha512-SPCNVar0eStsbmrS+2oovY5f6HFG+KFwsuHXepWuNpZMMyBRQPHMnevpiqS0rsF20XNvupbHdF0WZW34i0P8RQ==}
@@ -2215,7 +2215,7 @@ snapshots:
   '@biomejs/cli-win32-x64@1.9.4':
     optional: true
 
-  '@brillout/import@0.2.6': {}
+  '@brillout/import@0.2.7': {}
 
   '@brillout/json-serializer@0.5.24': {}
 
@@ -2253,7 +2253,7 @@ snapshots:
 
   '@brillout/vite-plugin-server-entry@0.7.15':
     dependencies:
-      '@brillout/import': 0.2.6
+      '@brillout/import': 0.2.7
       '@brillout/picocolors': 1.0.29
 
   '@conventional-changelog/git-client@2.5.1(conventional-commits-filter@5.0.0)(conventional-commits-parser@6.2.1)':
@@ -3660,7 +3660,7 @@ snapshots:
 
   vike@0.4.247(react-streaming@)(vite@7.2.6(@types/node@24.10.1)):
     dependencies:
-      '@brillout/import': 0.2.6
+      '@brillout/import': 0.2.7
       '@brillout/json-serializer': 0.5.24
       '@brillout/picocolors': 1.0.29
       '@brillout/require-shim': 0.1.2
